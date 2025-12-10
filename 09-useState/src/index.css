@@ -1,0 +1,52 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.incdec h1 {
+  background-color: lightgreen;
+  font-size: 48px;
+  margin: 50px; 
+  padding: 50px;
+  width: fit-content;
+
+}
+
+button {
+  background-color: #4CAF50;
+  margin: 20px;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.additems {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px; 
+  
+  
+}
+
+.additems button {
+  background-color: #008CBA;
+  margin: 0 10px;
+  padding: 10px 15px;
+  font-size: 18px;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.additems h4 {
+  margin: 0 10px;
+  font-size: 32px;
+
+}

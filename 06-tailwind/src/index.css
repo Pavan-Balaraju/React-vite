@@ -1,0 +1,4 @@
+@import "tailwindcss";
+.parent {
+  @apply flex flex-wrap items-start justify-start min-h-screen bg-gray-100;
+}

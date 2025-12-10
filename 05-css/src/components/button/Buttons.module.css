@@ -1,0 +1,10 @@
+.btn {
+  background-color: #e7f5aaff;
+  color: black;
+  padding: 10px 20px;
+  margin: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  width: fit-content;
+}

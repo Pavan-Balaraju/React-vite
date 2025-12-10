@@ -1,0 +1,49 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; 
+}
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body {
+  margin: 20px;
+}
+
+button {
+  margin: 20px;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+input {
+  margin: 20px;
+  padding: 10px;
+  font-size: 16px;
+} 
+
+.box {
+  width: 200px;
+  height: 200px;
+  background-color: lightblue;
+}
+
+.page1 {
+  height: 100vh;
+  background-color: #f0f0f0;
+  padding: 20px;
+}
+.page2 {
+  height: 100vh;
+  background-color: #e0e0e0;
+  padding: 20px;
+}
+.page3 {
+  height: 100vh;
+  background-color: #d0d0d0;
+  padding: 20px;
+}

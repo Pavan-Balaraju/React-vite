@@ -1,0 +1,30 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #a3f6f2ff;
+  padding: 20px;
+  text-align: center;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+
+.btn {
+  background-color: transparent;
+  border: 2px solid #939598;
+  color: #939598;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  width: fit-content;
+}
+
+.logo {
+  text-decoration: underline;
+  color: #ff2424ff;
+}
+.logo sup {
+  font-size: 15px;
+  color: #2424ffff;
+}
